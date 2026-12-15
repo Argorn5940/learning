@@ -63,6 +63,7 @@
 | [Datacamp: 【AI エディタ大進化!｜ Cursor v0.46】Cursor の基本から Agent モード操作や Cursor MCP の使い方まで！現役エンジニアが神アプデした Cursor を優しく実況解説](https://youtu.be/qPZqNjBdL2A?si=0FR6PHAeFrNDfjtt)                                                | ✅       |
 | [Datacamp: 【【Cursor 入門】初心者 OK！AI を使ってアプリ開発する方法を全て解説します AI 駆動開発入門~](https://youtu.be/rAsovLKXCXo?si=2idk8vXeHXtdPItn)                                                                                                             | ✅       |
 | [Datacamp: 【Context Engineering 101 – The Simple Strategy to 100x AI Coding](https://youtu.be/Mk87sFlUG28?si=C0932aK_AFx7tkpr)                                                                                                                                    | ❌       |
+| [Datacamp: Anthropic 公式の AI エージェント型コーディングツールを徹底解説。VS Code 拡張・Plan Mode・CLAUDE.md からテスト駆動開発・自動化フックまで、業務で即使える実践テクニックをハンズオンで習得 Udemy](https://www.udemy.com) | ❌       |
 
 ## Linux
 
