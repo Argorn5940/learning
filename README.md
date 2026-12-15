@@ -33,7 +33,7 @@
 | [Datacamp: Golang - JDeveloping a Terminal App in Go with Bubble Tea](https://youtu.be/_gzypL-Qv-g?si=8W80Zv-sCY-3Dr4r)                                           | ✅       |
 | [Datacamp: Understanding the Bubble Tea TUI Framework Architecture for Building Terminal Apps in Go/Golang](https://youtu.be/ERaZi0YvBRs?si=C4s2E8dKk904woEv)     | ✅       |
 | [Datacamp: How to Build a Terminal App in Go/Golang with the Bubble Tea TUI Framework and Urban Dictionary API](https://youtu.be/DEeFnVj3cv8?si=fu01d8_7IaU1iZql) | ✅       |
-| [Datacamp: Build beautiful CLI apps in Go](https://youtu.be/KaRv8veSdHU?si=rlo4rIKoAK1LXhRw)                                                                      | ❌       |
+| [Datacamp: Build beautiful CLI apps in Go](https://youtu.be/KaRv8veSdHU?si=rlo4rIKoAK1LXhRw)                                                                      | ✅       |
 
 ## Infrastructure
 
